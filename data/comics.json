@@ -1,0 +1,23 @@
+[
+  {
+    "id": "hau-tuoc-maron",
+    "title": "Hầu Tước Maron",
+    "cover": "data/hau-tuoc-maron/cover.jpg",
+    "genres": [
+      "Fantasy",
+      "Manhwa"
+    ],
+    "status": "Đang cập nhật",
+    "chapterCount": 39,
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "merry-guide-to-a-bad-ending",
+    "title": "Merry Guide To A Bad Ending",
+    "cover": "data/merry-guide-to-a-bad-ending/cover.jpg",
+    "genres": [],
+    "status": "Đang cập nhật",
+    "chapterCount": 2,
+    "updatedAt": "2026-12-01"
+  }
+]

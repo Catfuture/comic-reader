@@ -1,0 +1,6 @@
+html.locked body > :not(#pin-gate):not(script){display:none!important}
+#pin-gate[hidden]{display:none!important}
+#pin-gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 15%,#272039,#101116 65%);color:#f4f3fa;color-scheme:dark}
+.pin-card{width:min(100%,400px);background:#1a1c25;border:1px solid #393449;border-radius:24px;padding:32px;box-shadow:0 20px 70px #0005;text-align:center}
+.pin-mark{display:grid;place-items:center;width:60px;height:60px;margin:0 auto 20px;background:#302747;color:#b9a3ff;border-radius:18px;font-size:28px}
+.pin-card h1{font-size:25px;margin:12px 0 6px}.pin-card p{color:#aaa9bb;margin:0 0 20px;font-size:14px}.pin-card small{color:#b9a3ff;letter-spacing:2px}.pin-card label{display:block;text-align:left;font-size:14px;margin-bottom:8px}.pin-field{display:flex;gap:8px}.pin-field input{width:100%;min-width:0;letter-spacing:4px;background:#101116;color:#fff;border-color:#393449}.pin-field button{background:#272535;color:#fff}.pin-submit{width:100%;margin-top:12px;background:#b9a3ff;color:#15121e;font-weight:700;border:0}.pin-card #pin-error{color:#ff9eaa;min-height:24px;margin:8px 0 0;text-align:left}.pin-note{margin-top:18px!important;margin-bottom:0!important}.header-lock{margin-left:8px;font-size:13px;padding:8px 10px}
