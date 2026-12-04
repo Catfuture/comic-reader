@@ -28,5 +28,14 @@
     "status": "Đang cập nhật",
     "chapterCount": 6,
     "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "trap",
+    "title": "Trap",
+    "cover": "data/trap/cover.jpg",
+    "genres": [],
+    "status": "Đang cập nhật",
+    "chapterCount": 1,
+    "updatedAt": "2026-12-04"
   }
 ]
