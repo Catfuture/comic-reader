@@ -8,17 +8,8 @@
       "Manhwa"
     ],
     "status": "Đang cập nhật",
-    "chapterCount": 39,
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "merry-guide-to-a-bad-ending",
-    "title": "Merry Guide To A Bad Ending",
-    "cover": "data/merry-guide-to-a-bad-ending/cover.jpg",
-    "genres": [],
-    "status": "Đang cập nhật",
-    "chapterCount": 2,
-    "updatedAt": "2026-12-01"
+    "chapterCount": 40,
+    "updatedAt": "2026-12-06"
   },
   {
     "id": "starting-the-villainess-life-with-0-gold",
@@ -27,15 +18,6 @@
     "genres": [],
     "status": "Đang cập nhật",
     "chapterCount": 6,
-    "updatedAt": "2026-12-04"
-  },
-  {
-    "id": "trap",
-    "title": "Trap",
-    "cover": "data/trap/cover.jpg",
-    "genres": [],
-    "status": "Đang cập nhật",
-    "chapterCount": 1,
-    "updatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05"
   }
 ]

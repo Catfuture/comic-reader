@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   // Doi ma PIN tai day. Day chi la khoa giao dien, khong phai bao mat server.
-  const PIN = '165432';
+  const PIN = '123456';
   const key = 'manhwa-unlocked:' + new URL('./', location.href).pathname;
   const root = document.documentElement;
   const gate = document.getElementById('pin-gate');
