@@ -1,5 +1,32 @@
 [
   {
+    "id": "100-curses-of-the-ellestone-manor",
+    "title": "100 Curses Of The Ellestone Manor",
+    "cover": "data/100-curses-of-the-ellestone-manor/cover.jpg",
+    "genres": [],
+    "status": "Đang cập nhật",
+    "chapterCount": 1,
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "100-raw",
+    "title": "100 Raw",
+    "cover": "data/100-raw/cover.jpg",
+    "genres": [],
+    "status": "Đang cập nhật",
+    "chapterCount": 0,
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "cach-de-song-sot-khi-lam-vo-cong-tuoc-quai-vat",
+    "title": "Cach De Song Sot Khi Lam Vo Cong Tuoc Quai Vat",
+    "cover": "data/cach-de-song-sot-khi-lam-vo-cong-tuoc-quai-vat/cover.jpg",
+    "genres": [],
+    "status": "Đang cập nhật",
+    "chapterCount": 27,
+    "updatedAt": "2026-12-09"
+  },
+  {
     "id": "hau-tuoc-maron",
     "title": "Hầu Tước Maron",
     "cover": "data/hau-tuoc-maron/cover.jpg",
@@ -8,8 +35,17 @@
       "Manhwa"
     ],
     "status": "Đang cập nhật",
-    "chapterCount": 40,
-    "updatedAt": "2026-12-06"
+    "chapterCount": 39,
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "id": "living-to-survive-as-the-monster-dukes-wife",
+    "title": "Living To Survive As The Monster Dukes Wife",
+    "cover": "data/living-to-survive-as-the-monster-dukes-wife/cover.jpg",
+    "genres": [],
+    "status": "Đang cập nhật",
+    "chapterCount": 20,
+    "updatedAt": "2026-12-08"
   },
   {
     "id": "starting-the-villainess-life-with-0-gold",
